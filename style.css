@@ -50,7 +50,7 @@ footer {
 }
 
 .preco {
-    font-size: medium;
-    color: #333333;
-    font-weight: 50px;
+    font-size: 1.1rem;
+    color: #c0392b;
+    font-weight: bold;
 }
