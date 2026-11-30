@@ -37,7 +37,6 @@ h2 {
 article {
   background-color: white;
   padding: 16px;
-  margin-bottom: 12px;
   border-radius: 8px;                         /* cantos arredondados */
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);   /* sombra leve */
 }
@@ -53,4 +52,21 @@ footer {
     font-size: 1.1rem;
     color: #c0392b;
     font-weight: bold;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+.lista-produtos {
+  display: flex;
+  flex-wrap: wrap;  
+  gap: 16px;         
+}
+
+
+article {
+  flex: 1 1 250px;
 }
