@@ -7,13 +7,13 @@
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background-color: #fff8f0;  /* creme claro */
-  color: #333333;             /* cinza-escuro, cansa menos a vista que o preto puro */
-  line-height: 1.5;           /* espaço entre as linhas */
+  background-color: #fff8f0;  
+  color: #333333;             
+  line-height: 1.5;           
 }
 
 header {
-  background-color: #c0392b;  /* vermelho */
+  background-color: #c0392b;  
   color: white;
   text-align: center;
   padding: 32px 16px;
@@ -37,8 +37,8 @@ h2 {
 article {
   background-color: white;
   padding: 16px;
-  border-radius: 8px;                         /* cantos arredondados */
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);   /* sombra leve */
+  border-radius: 8px;                         
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);   
 }
 
 footer {
@@ -76,7 +76,7 @@ article {
 .preco {
   margin-top: auto;
 }
-/* Só vale para telas de até 600px de largura */
+
 @media (max-width: 600px) {
   header {
     padding: 24px 12px;
@@ -95,12 +95,12 @@ article {
   background-color: #c0392b;
   color: white;
   font-weight: bold;
-  cursor: pointer;   /* mostra a "mãozinha" ao passar o mouse */
+  cursor: pointer;   
 }
 
 .btn-adicionar:hover,
 #limpar:hover {
-  background-color: #a93226;   /* escurece ao passar o mouse */
+  background-color: #a93226;   
 }
 
 #pedido {
@@ -110,5 +110,44 @@ article {
 }
 
 #lista-pedido {
-  margin: 8px 0 8px 20px;   /* recuo para as bolinhas da lista aparecerem */
+  list-style: none;
+  margin: 8px 0;
+}
+#lista-pedido li {
+  display: flex;          
+  align-items: center;    
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.btn-quantidade {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;     
+  background-color: #c0392b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#finalizar {
+  margin-top: 8px;
+  margin-left: 8px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #25d366;   
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#finalizar:hover:not(:disabled) {
+  background-color: #1ebe57;
+}
+
+#finalizar:disabled {
+  background-color: #aaaaaa;
+  cursor: not-allowed;   
 }
