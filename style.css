@@ -69,4 +69,46 @@ main {
 
 article {
   flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.preco {
+  margin-top: auto;
+}
+/* Só vale para telas de até 600px de largura */
+@media (max-width: 600px) {
+  header {
+    padding: 24px 12px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+.btn-adicionar,
+#limpar {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #c0392b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;   /* mostra a "mãozinha" ao passar o mouse */
+}
+
+.btn-adicionar:hover,
+#limpar:hover {
+  background-color: #a93226;   /* escurece ao passar o mouse */
+}
+
+#pedido {
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+#lista-pedido {
+  margin: 8px 0 8px 20px;   /* recuo para as bolinhas da lista aparecerem */
 }

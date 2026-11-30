@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lanchonete do Bairro - Cardápio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -22,16 +23,19 @@
                 <h3>X-Burger</h3>
                 <p>Pão, hambúrger, queijo e salada.</p>
                 <p class="preco">R$ 18,50</p>
+                <button class="btn-adicionar" data-nome="X-Burger" data-preco="18.50">Adicionar</button>
             </article>
             <article>
                 <h3>X-Tudo</h3>
                 <p>Pão, hambúrger, queijo, carne, bacon e salada.</p>
                 <p class="preco">R$ 25,90</p>
+                <button class="btn-adicionar" data-nome="X-Tudo" data-preco="25.90">Adicionar</button>
             </article>
             <article>
                 <h3>X-Salada</h3>
                 <p>Pão, hambúrguer, carne, porção de salada extra e queijo</p>
                 <p class="preco">R$ 20,90</p>
+                <button class="btn-adicionar" data-nome="X-Salada" data-preco="20.90">Adicionar</button>
             </article>
             </div>
 
@@ -44,16 +48,19 @@
                  <article>
                 <h3>Batata Frita</h3>
                 <p class="preco">R$ 25,00</p>
+                <button class="btn-adicionar" data-nome="Batata Frita" data-preco="25.00">Adicionar</button>
             </article>
 
             <article>
                 <h3>Mandioca Frita</h3>
                 <p class="preco">R$ 28,00</p>
+                <button class="btn-adicionar" data-nome="Mandioca" data-preco="28.00">Adicionar</button>
             </article>
 
             <article>
                 <h3>Frango a passarinho</h3>
                 <p class="preco">R$ 40,00</p>
+                <button class="btn-adicionar" data-nome="Frango a passarinho" data-preco="40.00">Adicionar</button>
             </article>
             </div>
         </section>
@@ -65,18 +72,27 @@
                  <article>
                 <h3>Refrigeante (350 ml)</h3>
                 <p class="preco">R$ 7,00</p>
+                <button class="btn-adicionar" data-nome="Refrigerante" data-preco="7.00">Adicionar</button>
             </article>
 
             <article>
                 <h3>Suco natural (400 ml)</h3>
                 <p class="preco">R$ 10,00</p>
+                <button class="btn-adicionar" data-nome="Suco natural" data-preco="10.00">Adicionar</button>
             </article>
 
             <article>
                 <h3>Água mineral (500 ml)</h3>
                 <p class="preco">R$ 4,00</p>
+                <button class="btn-adicionar" data-nome="Água mineral" data-preco="4.00">Adicionar</button>
             </article>
             </div>
+        </section>
+        <section id="pedido">
+             <h2>Seu pedido</h2>
+            <ul id="lista-pedido"></ul>
+            <p>Total: <strong id="total">R$ 0,00</strong></p>
+             <button id="limpar">Limpar pedido</button>
         </section>
     </main>
 
